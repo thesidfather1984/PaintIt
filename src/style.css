@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: #12131a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #e8e8ef;
+}
+
+#app {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: center;
+  text-align: center;
+}
+
+#app h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.02em;
+}
+
+#game {
+  display: block;
+  width: min(96vw, 960px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #2b2d3a;
+  border-radius: 8px;
+  background: #0b0c12;
+}
+
+.note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #8a8da0;
+}

@@ -1,0 +1,16 @@
+{
+  "name": "paintit",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "PaintIt — a browser game (Vite + TypeScript + HTML5 Canvas). Scaffolding only; the game is not implemented yet.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "vite": "^7.0.0"
+  }
+}
